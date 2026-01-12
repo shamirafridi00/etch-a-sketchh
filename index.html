@@ -3,13 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Etch a Sketch</title>
+    <title>Etch-a-Sketch</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    
+    <div id="main-wrapper">
+        <div id="canvas-area">
+            <h1>Etch-a-Sketch</h1>
+            <div id="controls">
+                <button id="reset-button">New Grid</button>
+                <button id="clear-button">Clear</button>
+            </div>
+            <div id="container" aria-label="etch-a-sketch grid"></div>
+        </div>
 
+        <div id="sidebar">
+            <div class="sidebar-section">
+                <h3>Color</h3>
+                <input type="color" id="color-picker" value="#000000" aria-label="Color picker">
+            </div>
 
-<script src="script.js"></script>
+            <div class="sidebar-section">
+                <h3>Brush Size</h3>
+                <div id="brush-preview" aria-label="Brush size preview"></div>
+                <div class="slider-container">
+                    <input type="range" id="brush-size" min="10" max="50" value="20" aria-label="Brush size slider">
+                    <span id="brush-size-value">20</span>px
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <button id="eraser-btn" class="tool-btn" aria-label="Toggle eraser (E)">🧹 Eraser</button>
+                <button id="fill-btn" class="tool-btn" aria-label="Fill entire canvas">🪣 Fill</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
 </body>
 </html>
